@@ -9,6 +9,9 @@
 		<PlatformTarget>x64</PlatformTarget>
 		<LangVersion>latest</LangVersion>
 		<NoWarn>$(NoWarn);MSB3277</NoWarn>
+		<EnableSourceControlManagerQueries>false</EnableSourceControlManagerQueries>
+		<EnableSourceLink>false</EnableSourceLink>
+		<PublishRepositoryUrl>false</PublishRepositoryUrl>
 	</PropertyGroup>
 
 	<ItemGroup>
