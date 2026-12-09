@@ -12,7 +12,7 @@ FireDamageZone is an AutoCAD plugin developed using **C# and .NET 8** to automat
 
 1. Load `FireDamageZone.dll` using the AutoCAD `NETLOAD` command.
 2. Run the `FIREDAMAGEZONE` command.
-3. Select the required bund wall polylines.
+3. Select the required bund wall boundaries as rectangle(s).
 4. The program automatically generates the fire damage zone geometry.
 
 ## Demo
